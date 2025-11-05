@@ -8,13 +8,13 @@ export class AasaController {
           apps: [],
           details: [
             {
-              appID: "7WUR3QM973.com.mario-panApp.Coordiy",
+              appID: "28C9699HF6.com.gatot.MyQuickCook",
               paths: ["/*"]
             }
           ]
         },
         appclips: {
-          apps: ["7WUR3QM973.com.mario-panApp.Coordiy.Coordiy"]
+          apps: ["28C9699HF6.com.gatot.MyQuickCook.Clip"]
         }
       };
 
